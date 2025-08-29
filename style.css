@@ -145,6 +145,8 @@ a:hover {
     flex: 1;
     text-align: center;
     justify-content: right;
+    display: flex;
+    align-items: stretch; /* Stretches children (the image) to fill the height */
     
 }
 
@@ -153,7 +155,11 @@ a:hover {
     height: auto; /* Maintain aspect ratio */
     text-align: center;
     margin-bottom: 50px;
-    /* border-radius: 10px; Adjust the value as needed */
+    border-radius: 10px; /* Adjust the value as needed for rounded corners */
+    /* Add or modify these for vertical filling and object fit */
+    flex-grow: 1; /* Allows the image to grow and fill available vertical space */
+    object-fit: cover; /* Ensures the image covers the area without distortion, cropping if necessary */
+    width: 90%;
 }
 
 .hidden {

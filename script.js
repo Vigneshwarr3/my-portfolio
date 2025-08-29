@@ -108,11 +108,15 @@ function filterProjects() {
     projects.forEach(project => {
         const projectTags = Array.from(project.querySelectorAll('.tags .tag span:last-child')).map(tag => tag.textContent.trim());
 
-        if (selectedTags.size === 0 || [...selectedTags].some(tag => projectTags.includes(tag))) {
-            project.style.display = 'block'; // Show project
+        if (
+            selectedTags.size === 0 ||
+            [...selectedTags].every(tag => projectTags.includes(tag))
+        ) {
+            project.style.display = 'block';
         } else {
-            project.style.display = 'none'; // Hide project
+            project.style.display = 'none';
         }
+
     });
 }
 
