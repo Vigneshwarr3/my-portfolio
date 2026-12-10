@@ -1,153 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vigneshwar's Portfolio</title>
-    <meta name="description" content="Vigneshwar is a graduate student at Indiana University. Previously he worked as a data analyst and has strong aspiration to become a Data Scientist.">
-    <meta name="keywords" content="Vigneshwar R, Ravi Rao, CEG, College of Engineering Guindy, Indiana University, Indiana University Indianapolis, Data Science, Data Analyst, Data Scientist">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%2210 0 100 100%22><text y=%22.90em%22 font-size=%2290%22>🪴</text></svg>"></link>
-    <link rel="canonical" href="https://vigneshwarr.com">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vigneshwarr.com">
-    <meta property="og:title" content="Vigneshwar R">
-    <meta name="og:description" content="Vigneshwar is a graduate student at Indiana University. Previously he worked as a data analyst and has strong aspiration to become a Data Scientist.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vigneshwar Ravi Rao · AI/ML Engineer</title>
+  <meta name="description" content="Vigneshwar Ravi Rao is an AI/ML Engineer with 4+ years building and shipping ML systems, including LLM agents, forecasting and generative vision models deployed as live apps.">
+  <link rel="canonical" href="https://vigneshwarr.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vigneshwarr.com/">
+  <meta property="og:title" content="Vigneshwar Ravi Rao · AI/ML Engineer">
+  <meta property="og:description" content="AI/ML Engineer with 4+ years building and shipping ML systems, including LLM agents, forecasting and generative vision models deployed as live apps.">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-    <nav id = "desktop-nav">
-        <div class = "logo"><a href="#home" onclick="showSection(event, 'home')">Vigneshwar R</a></div>
-        <div>
-            <ul class = "nav-links">
-                <li><a href="./assets/Vigneshwar R_resume-DS.pdf" target="_blank"><i class="fas fa-file-alt"></i><span class="link-text">Resume</span></a></li>
-                <li><a href="#projects" onclick="showSection(event, 'projects')"><i class="fas fa-laptop-code"></i><span class="link-text">Projects</span></a></li>
-                <li><a href="#about" onclick="showSection(event, 'about')"><i class="fas fa-user"></i><span class="link-text">About</span></a></li>
-                <li class="divider"></li> <!-- Divider -->
-                <li><a href="https://www.linkedin.com/in/vigneshwarravirao/" target="_blank"><i class="fab fa-linkedin-in"></i><span class="link-text">LinkedIn</span></a></li>
-            </ul>
-        </div>
+<body class="home">
+  <header class="wrap">
+    <nav class="site-nav" aria-label="Main">
+      <a class="name" href="index.html">Vigneshwar Ravi Rao</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="assets/Vigneshwar%20R_resume-DS.pdf" target="_blank" rel="noopener">Resume</a></li>
+      </ul>
     </nav>
-    <section id = "home" class="hidden">
-        <div class="home-container">
-        <div id = "home-text">
-            <h1>Hello World 👋🏼</h1>
-            <p>I'm Vigneshwar, a graduate student 🎓 at <a href="https://luddy.indianapolis.iu.edu/degrees/masters/data-science/index.html" target="_blank">Indiana University Indianapolis</a> 🏛️ majoring in Data Science.</p>
-            <p>Also I'm working as a Research Assistant in SETH lab 🧑🏻‍💻 under <a href="https://ekmurav.wixsite.com/empathy" target="_blank">Dr. Ekaterina Muravevskaia</a>.</p>
-            <p>Previously, I worked as a Data Analyst 📈 at <a href="https://www.tcs.com/" target="_blank">TCS</a> 🏢 for 4 years.</p>
-        </div>
+  </header>
 
-        <div>
-            <img id = "home-img" src = "assets/vignesh.svg" alt="intro"/>
-            <!-- 
-            <span class = "double-arrow">
-                <img src="https://img.icons8.com/?size=100&id=60662&format=png&color=000000" alt="Down Arrow" style="width: 50px; height: 50px; animation: fadeIn 1s ease-out 2s forwards;"" />
-            </span>  How to add an arrow here and make it appear after few seconds the home page is loaded? 
-            -->
-        </div> 
-        
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1 class="big">Vigneshwar Ravi Rao</h1>
+        <div class="role">AI/ML Engineer</div>
+        <p class="summary">AI/ML Engineer with 4+ years building and shipping ML systems, including LLM agents, forecasting and generative vision models deployed as live apps. I'm always learning, and I enjoy turning slow manual work into automations that save time and money.</p>
+        <div class="meta">
+          <span>San Francisco, CA (open to relocate)</span>
+          <a href="mailto:raviraovigneshwar@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/vigneshwarravirao/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Vigneshwarr3" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="figure">
+        <img src="assets/vignesh-figure.svg" alt="Illustration of Vigneshwar" width="328" height="1002">
+      </div>
     </section>
-    <section id="projects" class="hidden">
-        <h1>Check out my works 📝</h1>
-        <!-- <h2 style="text-align: left;" >Include</h2> -->
-        <!-- Filter -->
-        <div id="tag-buttons" class="tag-buttons">
-            <!-- Tag buttons will be dynamically added here -->
-        </div>
+  </main>
 
-        <div class="projects-container">
-
-            <div class="project-card" data-url="https://github.com/raghuveer9303/DentaVision/blob/main/Models/README.md" onclick="window.location.href=this.getAttribute('data-url');">
-                <div class = "project-content">
-                    <h3>Dental Vision</h3>
-                    <p>An end-to-end Deep learning project that classifies 6 dental diseases.</p>
-                    <div class="tags">
-                        <div class="tag"> <span>🐍 Python</span> </div>
-                        <div class="tag"> <span>🧠 Deep learning</span> </div>
-    
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card" data-url="https://github.com/Vigneshwarr3/car_price_predictor/blob/main/Readme.md" onclick="window.location.href=this.getAttribute('data-url');">
-                <div class = "project-content">
-                    <h3>Car Price Prediction</h3>
-                    <p>An end-to-end machine learning project that predicts used car prices.</p>
-                    <div class="tags">
-                        <div class="tag"> <span>🐍 Python</span> </div>
-                        <div class="tag"> <span>🧠 Machine learning</span> </div>
-    
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-url="https://github.com/Vigneshwarr3/cars24/blob/main/README.md" onclick="window.location.href=this.getAttribute('data-url');">
-                <div class = "project-content">
-                    <h3>Linear Regression</h3>
-                    <p>Using linear regression found the selling price of a used car based on its features.</p>
-                    <div class="tags">
-                        <div class="tag"> <span>📚 R Program</span> </div>
-                        <div class="tag"> <span>🧠 Machine learning</span> </div>
-                    </div>
-                </div>
-            </div> 
-
-            <div class="project-card" data-url="https://github.com/Vigneshwarr3/Tornado_project/blob/main/README.md" onclick="window.location.href=this.getAttribute('data-url');">
-                <div class = "project-content">
-                    <h3>Visualizing Tornado Data</h3>
-                    <p>Using 7 decades of Tornado data our team used Python & libraries to visualize it.</p>
-                    <div class="tags">
-                        <div class="tag"> <span>🐍 Python</span> </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-url="https://github.com/Vigneshwarr3/Data-Analysis-using-SQL/blob/main/SQL%20Business%20Case%20Study.pdf" onclick="window.location.href=this.getAttribute('data-url');">
-                <div class = "project-content">
-                    <h3>Target Data Analysis</h3>
-                    <p>Analyzed Target's sales data using SQL in Big Query and found actionable insights.</p>
-                    <div class="tags">
-                        <div class="tag"> <span> 📚 SQL</span> </div>
-                    </div>
-                </div>
-            </div>       
-            
-            <div class="project-card" data-url="https://github.com/Vigneshwarr3/Exploratory-Data-Analysis/blob/main/Netflix%20CaseStudy.pdf" onclick="window.location.href=this.getAttribute('data-url');">
-                <div class = "project-content">
-                    <h3>Netflix EDA</h3>
-                    <p>Conducted EDA and found actionable insights that would boost traction on the platform.</p>
-                    <div class="tags">
-                        <div class="tag"> <span>🐍 Python</span> </div>
-                    </div>
-                </div>
-            </div>   
-
-            <!-- Repeat for more projects -->
-        </div>
-    </section>
-    <section id = "about" class="about-section hidden">
-        <div class="about-image">
-            <img id="about-img" src="/assets/Vigneshwar.jpg" alt="Vigneshwar R" width="500" height="200">
-        </div>
-        <div class="about-text">
-            <h1>Nice to meet you 🙋🏼‍♂️</h1>
-            <p>I'm Vigneshwar - a Data analyst with 4 years of experience, with a strong aspiration to become a Data Scientist, currently pursuing masters in applied data science at <a href="https://luddy.indianapolis.iu.edu/degrees/masters/data-science/index.html" target="_blank">IU Indy</a>.</p>
-            <br>
-            <h3>My Journey</h3>
-            <p>I actually started out as a Mechanical Engineering graduate from <a href="https://www.auegov.ac.in/Department/mech" target="_blank">College of Engineering Guindy, Anna University</a>. After completing my degree, I joined TCS as a Bill of Materials (BOM) Analyst. I quickly pivoted to a Data Analyst role, after gaining basic data skills through <a href="https://www.scaler.com/data-science-course/?no_redirect=true#curriculum" target="_blank">Scaler</a>. Over the years, I’ve developed skills in automation, data analysis and data visualization using Tableau, along with programming in Python, SQL, and VBA.</p>
-            <br>
-            <p>While working as a Data Analyst, I observed how companies are striving to automate their processes and find business solutions using AI and ML. This intrigued me and sparked my curiosity about the field, which ultimately led me to pursue a master’s degree in it.</p>
-            <br>
-            <p>Please feel free to connect or reach out to me through <a href="https://www.linkedin.com/in/vigneshwarravirao/" target="_blank">LinkedIn</a>.</p>
-            <br>
-            <p>✌️
-                <br>
-                Vigneshwar R
-            </p>
-        </div>
-    </section>
-    
-    <script src="script.js"></script>
+  <footer class="wrap">
+    <div class="site-footer">
+      <span>© 2026 Vigneshwar Ravi Rao</span>
+      <nav aria-label="Contact">
+        <a href="mailto:raviraovigneshwar@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/vigneshwarravirao/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Vigneshwarr3" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

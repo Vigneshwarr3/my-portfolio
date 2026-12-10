@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects · Vigneshwar Ravi Rao</title>
+  <meta name="description" content="Projects by Vigneshwar Ravi Rao: LLM agents, forecasting, text-to-SQL, fine-tuning and computer vision, most of them deployed as live apps.">
+  <link rel="canonical" href="https://vigneshwarr.com/projects.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vigneshwarr.com/projects.html">
+  <meta property="og:title" content="Projects · Vigneshwar Ravi Rao">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="wrap">
+    <nav class="site-nav" aria-label="Main">
+      <a class="name" href="index.html">Vigneshwar Ravi Rao</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="assets/Vigneshwar%20R_resume-DS.pdf" target="_blank" rel="noopener">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Projects</h1>
+      <div class="filter" role="group" aria-label="Filter projects by skill" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="llm" aria-pressed="false">LLM &amp; Agents</button>
+        <button type="button" data-filter="ml" aria-pressed="false">Machine Learning</button>
+        <button type="button" data-filter="dl" aria-pressed="false">Deep Learning</button>
+        <button type="button" data-filter="cv" aria-pressed="false">Computer Vision</button>
+        <button type="button" data-filter="nlp" aria-pressed="false">NLP</button>
+        <button type="button" data-filter="data" aria-pressed="false">Data Engineering</button>
+        <button type="button" data-filter="cloud" aria-pressed="false">Cloud</button>
+        <button type="button" data-filter="mlops" aria-pressed="false">MLOps</button>
+      </div>
+      <p class="filter-status" aria-live="polite"></p>
+    </div>
+
+    <div class="cards">
+      <article class="card" id="chicago-crime" data-groups="llm ml data mlops">
+        <h3>Chicago Crime Forecasting and Chat Platform</h3>
+        <p>Nightly data pipelines and area-level forecasts that beat a last-week baseline by 24–27% MAE. A chat agent routes questions to Neo4j (via MCP), SQL, forecasts or vector search.</p>
+        <div class="groups"></div>
+        <div class="stack">LightGBM · MLflow · Airflow · Spark · Iceberg · PostgreSQL · Neo4j · LangGraph · MCP · FastAPI · Docker</div>
+        <div class="links">
+          <a href="https://chicagocrimeproject.vigneshwarr.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Vigneshwarr3/chicago_crime_project" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="text-to-sql" data-groups="llm nlp data mlops">
+        <h3>Text-to-SQL Agent and Benchmark</h3>
+        <p>Plain-English querying over 8.7M records with query validation, retries and tracing. Over 3,840 scored responses, prompt rules raised a simple agent's accuracy from 62% to 93%.</p>
+        <div class="groups"></div>
+        <div class="stack">LangGraph · Groq · PostgreSQL · Airflow · Langfuse · Docker · GitHub Actions</div>
+        <div class="links">
+          <a href="https://text2sql.vigneshwarr.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Vigneshwarr3/sql_chatbot" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://github.com/Vigneshwarr3/chicago-text2sql" target="_blank" rel="noopener">Benchmark ↗</a>
+          <a href="https://arxiv.org/abs/2609.22917" target="_blank" rel="noopener">Paper ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="habit-tracker" data-groups="llm ml nlp mlops">
+        <h3>Habit Tracker</h3>
+        <p>A self-hosted app I use daily that classifies Mac and Android activity automatically. It matches locally with embeddings before calling an LLM, and learns from my corrections.</p>
+        <div class="groups"></div>
+        <div class="stack">FastAPI · SQLite · LightGBM · MiniLM embeddings · knowledge graph · Docker · Tailscale</div>
+        <div class="links">
+          <a href="https://github.com/Vigneshwarr3/personalized_habit_tracker" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="van-gogh-studio" data-groups="dl cv mlops">
+        <h3>Van Gogh Studio</h3>
+        <p>Replicated CycleGAN and trained it for 100 epochs to turn any photo into a Van Gogh-style painting.</p>
+        <div class="groups"></div>
+        <div class="stack">PyTorch · CycleGAN · SLURM · NVIDIA H100 · TensorBoard</div>
+        <div class="links">
+          <a href="https://vangoghstudio.vigneshwarr.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Vigneshwarr3/cycle_gan" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="clinical-qa" data-groups="llm dl nlp">
+        <h3>Clinical QA Fine-Tuning</h3>
+        <p>Fine-tuned Llama 3.2 1B on PubMedQA and published the model to Hugging Face Hub.</p>
+        <div class="groups"></div>
+        <div class="stack">Hugging Face · LoRA/PEFT · TRL · W&amp;B</div>
+        <div class="links">
+          <a href="https://github.com/Vigneshwarr3/Deep-Learning/blob/main/Fine-Tuning%20Llama%203.2%20Instruct.ipynb" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="dental-vision" data-groups="dl cv mlops">
+        <h3>Dental Vision</h3>
+        <p>Fine-tuned a Vision Transformer and 5 other models to classify dental images.</p>
+        <div class="groups"></div>
+        <div class="stack">PyTorch · ViT · CNN · ResNet · FastAPI · Docker</div>
+        <div class="links">
+          <a href="https://dentalvision.onrender.com/" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/raghuveer9303/DentaVision/blob/main/Models/README.md" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="cloud-health" data-groups="data cloud">
+        <h3>Cloud Health Monitoring</h3>
+        <p>A full GCP setup that scores 5 health risks from synthetic patient vitals.</p>
+        <div class="groups"></div>
+        <div class="stack">Cloud Run · Cloud Functions · Pub/Sub · Cloud Scheduler · Cloud Storage · BigQuery</div>
+        <div class="links">
+          <a href="https://github.com/Vigneshwarr3/cloud-computing-project" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="aquifer-watch" data-groups="ml mlops">
+        <h3>Aquifer Watch <span class="small">(team hackathon)</span></h3>
+        <p>Modeling to impute unreported groundwater extraction in Texas counties.</p>
+        <div class="groups"></div>
+        <div class="stack">LightGBM · MLflow</div>
+        <div class="links">
+          <a href="https://agricultural-data-analysis.vercel.app/aquifer" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Vigneshwarr3/FusionHack_2026" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" id="used-car-price" data-groups="ml data mlops">
+        <h3>Used-Car Price Prediction</h3>
+        <p>A served price model built on 19,000+ listings. A separate study raised R² from 0.66 to 0.93.</p>
+        <div class="groups"></div>
+        <div class="stack">Selenium · BeautifulSoup · Pandas · scikit-learn · FastAPI · Docker</div>
+        <div class="links">
+          <a href="https://findyourcarprice.streamlit.app/" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Vigneshwarr3/car_price_predictor" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://github.com/Vigneshwarr3/cars24" target="_blank" rel="noopener">Study ↗</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <div class="site-footer">
+      <span>© 2026 Vigneshwar Ravi Rao</span>
+      <nav aria-label="Contact">
+        <a href="mailto:raviraovigneshwar@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/vigneshwarravirao/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Vigneshwarr3" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+</body>
+</html>
