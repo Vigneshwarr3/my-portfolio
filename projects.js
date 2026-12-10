@@ -4,26 +4,11 @@
 (function () {
   const filter = document.querySelector('.filter');
   const status = document.querySelector('.filter-status');
-  const cards = Array.from(document.querySelectorAll('.card'));
+  const cards = Array.from(document.querySelectorAll('.card[data-groups]'));
   if (!filter || !cards.length) return;
 
   const buttons = Array.from(filter.querySelectorAll('button'));
   const allButton = filter.querySelector('[data-filter="all"]');
-  const names = {};
-  buttons.forEach(b => { names[b.dataset.filter] = b.textContent; });
-
-  // Fill each card's tag row from its data-groups, in the same order as the buttons.
-  const order = buttons.map(b => b.dataset.filter);
-  cards.forEach(card => {
-    const groups = card.dataset.groups.split(/\s+/);
-    const row = card.querySelector('.groups');
-    order.filter(g => groups.includes(g)).forEach(g => {
-      const tag = document.createElement('span');
-      tag.textContent = names[g];
-      row.appendChild(tag);
-    });
-  });
-
   const selected = new Set();
 
   function render() {
@@ -41,8 +26,8 @@
     });
 
     status.textContent = selected.size === 0
-      ? `Showing all ${cards.length} projects`
-      : `Showing ${shown} of ${cards.length} projects`;
+      ? `${cards.length} PROJECTS`
+      : `SHOWING ${shown} OF ${cards.length} PROJECTS`;
   }
 
   filter.addEventListener('click', e => {
